@@ -1,0 +1,6700 @@
+{
+ "cast": {
+  "remy": "remy",
+  "mom": "rosa",
+  "ivy": "ivy",
+  "mayor": "mayor",
+  "teacher": "teacher",
+  "neighbor": "gary",
+  "kid": "milo",
+  "kai": "kai"
+ },
+ "beats": [
+  {
+   "text": "In this town, ten hours on your phone turns you into a pigeon.",
+   "set": "school_front",
+   "place": {
+    "kid": [
+     0,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kid",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "kid",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "face": "happy",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "kid",
+     "do": "turkey",
+     "id": "kp",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "turkeys": [
+    {
+     "id": "kp",
+     "style": "pigeon",
+     "scale": 0.6,
+     "walk": [
+      [
+       "w3",
+       3.0,
+       4.0
+      ]
+     ],
+     "speed": 6.0,
+     "z_keys": [
+      [
+       "w3",
+       0
+      ],
+      [
+       "w5",
+       3.5
+      ],
+      [
+       "w8",
+       2.5
+      ],
+      [
+       "w10",
+       0
+      ]
+     ],
+     "pecks": [
+      "w11",
+      "w12"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:59:59",
+     "show": 0,
+     "hide": "w3",
+     "color": "#facc15",
+     "size": 0.8,
+     "pos": [
+      0,
+      0.5,
+      7.2
+     ]
+    },
+    {
+     "text": "10:00:00",
+     "show": "w3",
+     "color": "#ef4444",
+     "size": 0.8,
+     "pos": [
+      0,
+      0.5,
+      7.2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kid",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "amount": 0.45,
+     "punch": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "prop:flight",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w9",
+     "on": "prop:landed",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.5
+    ],
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "bird",
+     "w4",
+     0.6
+    ],
+    [
+     "bird",
+     "w11",
+     0.4
+    ]
+   ],
+   "frames": [
+    {
+     "name": "flight",
+     "pos": [
+      2.6,
+      3.4,
+      0
+     ],
+     "size": [
+      3,
+      3,
+      5
+     ]
+    },
+    {
+     "name": "landed",
+     "pos": [
+      3,
+      4,
+      0
+     ],
+     "size": [
+      2.4,
+      2.4,
+      2.2
+     ]
+    }
+   ]
+  },
+  {
+   "text": "My neighbor scrolled all night.",
+   "set": "bedroom",
+   "place": {
+    "neighbor": [
+     -3.0,
+     -1.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "neighbor",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "neighbor",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "dizzy"
+    },
+    {
+     "who": "neighbor",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "signs": [
+    {
+     "text": "3:00 AM",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.8,
+     "pos": [
+      -3.0,
+      -1.0,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Now he eats bread in the park.",
+   "set": "park",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    2
+   ],
+   "turkeys": [
+    {
+     "id": "gp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      0,
+      0.4,
+      0
+     ],
+     "pecks": [
+      "w2",
+      "w3+0.25",
+      "w6"
+     ]
+    },
+    {
+     "id": "g2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.6,
+      1.6,
+      50
+     ],
+     "pecks": [
+      "w1",
+      "w4"
+     ]
+    },
+    {
+     "id": "g3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.5,
+      1.2,
+      -60
+     ],
+     "pecks": [
+      "w0",
+      "w3"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_bread",
+     "name": "bread",
+     "pos": [
+      0.2,
+      2.4,
+      0.0
+     ],
+     "yaw": 10
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:bread",
+     "size": "medium",
+     "height": "high",
+     "az": 10
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     "w2",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "My teacher checked one more email. Poof. Pigeon.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     10
+    ],
+    "remy": [
+     5.0,
+     1.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "turkey",
+     "id": "tp",
+     "at": "w6"
+    },
+    {
+     "who": "remy",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "tp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "pecks": [
+      "w7+0.15"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "10:00:00",
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 0.8,
+     "over": "teacher"
+    }
+   ],
+   "frames": [
+    {
+     "name": "tpig",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "size": [
+      2.4,
+      2.4,
+      2.0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6-0.05",
+     "on": "teacher",
+     "size": "wide",
+     "height": "chest",
+     "az": -25,
+     "punch": "w6"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "remy",
+      "prop:tpig"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "I'm Remy, and every day I stop at nine hours and fifty nine minutes.",
+   "set": "driveway",
+   "place": {
+    "remy": [
+     0,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "hold",
+     "item": "phone",
+     "at": "w3",
+     "until": "w13"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hips",
+     "face": "smug",
+     "at": "w13",
+     "keep": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5-0.05",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w8-0.05",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:59",
+     "show": "w8",
+     "color": "#22c55e",
+     "size": 1.0,
+     "pos": [
+      0,
+      1.0,
+      6.6
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But the worst one is my mom.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -5,
+     0,
+     -80
+    ],
+    "remy": [
+     4.0,
+     2.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      -0.5,
+      0.3
+     ],
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "facepalm",
+     "face": "worried",
+     "at": "w6-0.20"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w4-0.05",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Phone at breakfast.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     -10,
+     0
+    ],
+    "remy": [
+     4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "cereal_bowl",
+     "name": "breakfast",
+     "on": "dining_table",
+     "x": 1.8,
+     "y": -7.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:breakfast"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Phone at dinner.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     -10,
+     0
+    ],
+    "remy": [
+     -4,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Phone in bed.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     -6.5,
+     -1.0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "lie",
+     "on": "bed",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "high",
+     "az": 35,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "She even walked into the fridge.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     1.5,
+     1.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      7.2,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "fall_back",
+     "at": "w5-0.10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pp_fridge",
+     "name": "fridge",
+     "pos": [
+      9.6,
+      1.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "follow": true
+    },
+    {
+     "at": "w3-0.10",
+     "on": [
+      "mom",
+      "prop:fridge"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 70,
+     "kick": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w5-0.10",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Then the mayor gave everyone a free game.",
+   "set": "school_front",
+   "place": {
+    "mayor": [
+     -2.0,
+     0.5,
+     -60
+    ],
+    "mom": [
+     2.0,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "give",
+     "to": "mom",
+     "item": "phone",
+     "at": "w3",
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "chest",
+     "az": 60
+    },
+    {
+     "at": "w6-0.05",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 45
+    }
+   ],
+   "signs": [
+    {
+     "text": "FREE GAME!",
+     "show": "w6",
+     "color": "#22c55e",
+     "size": 0.8,
+     "pos": [
+      -2.0,
+      0.5,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "I watched Mom's timer climb. Eight hours. Nine hours. Nine fifty nine.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -1.8,
+     0,
+     -15
+    ],
+    "remy": [
+     3.2,
+     1.6,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "signs": [
+    {
+     "text": "7:58:10",
+     "show": "w3",
+     "color": "#facc15",
+     "size": 0.8,
+     "hide": "w5",
+     "over": "mom"
+    },
+    {
+     "text": "8:00:00",
+     "show": "w5",
+     "color": "#facc15",
+     "size": 0.8,
+     "hide": "w7",
+     "over": "mom"
+    },
+    {
+     "text": "9:00:00",
+     "show": "w7",
+     "color": "#f97316",
+     "size": 0.8,
+     "hide": "w9",
+     "over": "mom"
+    },
+    {
+     "text": "9:59:59",
+     "show": "w9",
+     "color": "#ef4444",
+     "size": 0.8,
+     "over": "mom"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5-0.05",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w7-0.05",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w9-0.05",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": "w9"
+    }
+   ]
+  },
+  {
+   "text": "I grabbed for the phone. Too late. Poof. My mom was a pigeon. And she flew away.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -1.8,
+     0,
+     -15
+    ],
+    "remy": [
+     3.2,
+     1.6,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "remy",
+     "do": "run",
+     "to": [
+      1.9,
+      1.4
+     ],
+     "at": "w1-0.20"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 95,
+      "larm.swing": 80,
+      "torso.pitch": 12
+     },
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "turkey",
+     "id": "mp",
+     "at": "w7"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "shock",
+     "at": "w7+0.10"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      -10,
+      -14
+     ],
+     "at": "w15",
+     "stop": false
+    },
+    {
+     "who": "mom",
+     "do": "fly",
+     "h": 6,
+     "at": "w15"
+    },
+    {
+     "who": "remy",
+     "do": "point",
+     "xy": [
+      -8,
+      -10
+     ],
+     "face": "cry",
+     "at": "w16"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "mp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "mom",
+     "pecks": [
+      "w10"
+     ],
+     "z_keys": [
+      [
+       "w15",
+       0
+      ],
+      [
+       "w16+0.50",
+       8
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "mpig",
+     "pos": [
+      -1.8,
+      0,
+      0
+     ],
+     "size": [
+      2.4,
+      2.4,
+      2.0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "world_az": true
+    },
+    {
+     "at": "w5-0.05",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "punch": "w7"
+    },
+    {
+     "at": "w8",
+     "on": [
+      "remy",
+      "prop:mpig"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "at": "w13",
+     "on": "mom",
+     "size": "wide",
+     "height": "ground",
+     "az": 40,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     "w15",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "My best friend Ivy told me the one rule nobody reads.",
+   "set": "school_hall",
+   "place": {
+    "ivy": [
+     -2.2,
+     0.5,
+     -50
+    ],
+    "remy": [
+     2.2,
+     0.5,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "ivy",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "ivy",
+     "do": "face",
+     "face": "talk",
+     "at": "w4"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "sus",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ivy",
+      "remy"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 50
+    },
+    {
+     "at": "w6-0.05",
+     "on": "ivy",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w9-0.05",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": -30
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE #1",
+     "show": "w8",
+     "color": "#facc15",
+     "size": 0.8,
+     "pos": [
+      -2.2,
+      0.5,
+      6.8
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A pigeon turns back when its battery hits zero.",
+   "set": "baseplate",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "unturkey",
+     "id": "zp",
+     "at": "w8"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w8+0.10"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "zp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "pecks": [
+      "w2",
+      "w6"
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "BATTERY 1%",
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7,
+     "hide": "w7",
+     "pos": [
+      0,
+      0.5,
+      4.2
+     ]
+    },
+    {
+     "text": "0%",
+     "show": "w7",
+     "color": "#ef4444",
+     "size": 1.0,
+     "pos": [
+      0,
+      0.5,
+      7.0
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "zpig",
+     "pos": [
+      0,
+      0.5,
+      0
+     ],
+     "size": [
+      3.0,
+      2.4,
+      4.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:zpig",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8-0.05",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "punch": "w8"
+    }
+   ]
+  },
+  {
+   "text": "So I tried to drain Mom's phone. Videos. Brightness all the way up. Ninety nine percent. It would not die.",
+   "set": "bedroom",
+   "place": {
+    "remy": [
+     0,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "hold",
+     "item": "phone",
+     "at": 0,
+     "until": "w8-0.50"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "sus"
+    },
+    {
+     "who": "remy",
+     "do": "selfie",
+     "at": "w8+0.15",
+     "sink": 0,
+     "flash": 0.9,
+     "face": "joy"
+    },
+    {
+     "who": "remy",
+     "do": "hold",
+     "item": "phone",
+     "at": "w12"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "face": "sus",
+     "at": "w12",
+     "keep": true
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "furious",
+     "at": "w19-0.30"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "PLAY ALL",
+     "show": "w7",
+     "color": "#facc15",
+     "size": 0.8,
+     "hide": "w8",
+     "pos": [
+      0,
+      -1.0,
+      6.6
+     ]
+    },
+    {
+     "text": "99%",
+     "show": "w13",
+     "color": "#22c55e",
+     "size": 1.0,
+     "pos": [
+      0,
+      -1.0,
+      6.6
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w7-0.05",
+     "on": "remy",
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    },
+    {
+     "at": "w8-0.05",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "punch": "w8+0.15"
+    },
+    {
+     "at": "w13-0.05",
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w16-0.05",
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": "w19-0.30"
+    }
+   ]
+  },
+  {
+   "text": "And outside, more pigeons landed every minute.",
+   "set": "driveway",
+   "place": {
+    "remy": [
+     3.5,
+     3.0,
+     -15
+    ],
+    "mom": [
+     -2.0,
+     -3.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "land",
+     "at": "w4-0.30",
+     "dur": 0.5
+    },
+    {
+     "who": "remy",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "look",
+     "nod": -20,
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "mom": 9
+   },
+   "turkeys": [
+    {
+     "id": "lp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.5,
+      -1.0,
+      -17.616723516683763
+     ],
+     "z_keys": [
+      [
+       0.0,
+       10.0
+      ],
+      [
+       0.65,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -4.0,
+      -5.5,
+      -34.915082607549806
+     ],
+     "z_keys": [
+      [
+       0.0,
+       10.6
+      ],
+      [
+       0.85,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -0.5,
+      -6.5,
+      15.093447303985371
+     ],
+     "z_keys": [
+      [
+       0.0,
+       11.2
+      ],
+      [
+       1.05,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.5,
+      -2.5,
+      -42.756371333245724
+     ],
+     "z_keys": [
+      [
+       0.0,
+       11.8
+      ],
+      [
+       1.25,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -6.5,
+      -4.0,
+      3.5882004306689197
+     ],
+     "z_keys": [
+      [
+       0.0,
+       12.4
+      ],
+      [
+       1.45,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.0,
+      -6.0,
+      -13.431108308741443
+     ],
+     "z_keys": [
+      [
+       0.0,
+       13.0
+      ],
+      [
+       1.65,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.0,
+      0.5,
+      -44.20010752252932
+     ],
+     "z_keys": [
+      [
+       0.0,
+       13.6
+      ],
+      [
+       1.85,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "lp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.5,
+      0.0,
+      0.7435733189420262
+     ],
+     "z_keys": [
+      [
+       0.0,
+       14.2
+      ],
+      [
+       2.05,
+       0
+      ]
+     ]
+    },
+    {
+     "id": "mp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "mom",
+     "z_keys": [
+      [
+       0.0,
+       9
+      ],
+      [
+       "w4+0.20",
+       0
+      ]
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "yard",
+     "pos": [
+      -1.5,
+      -3.0,
+      0
+     ],
+     "size": [
+      10,
+      8,
+      4
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "wide",
+     "height": "ground",
+     "az": 35
+    },
+    {
+     "at": "w4-0.05",
+     "on": "prop:yard",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     0.1,
+     0.5
+    ],
+    [
+     "bird",
+     "w4",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Then I followed the pigeons to the park.",
+   "set": "park",
+   "place": {
+    "remy": [
+     -14,
+     1.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "walk",
+     "to": [
+      -8.0,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "turkeys": [
+    {
+     "id": "fp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -9.0,
+      0.0,
+      -90
+     ],
+     "walk": [
+      [
+       0.0,
+       5.0,
+       0.0
+      ]
+     ],
+     "speed": 7.0
+    },
+    {
+     "id": "fp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -8.0,
+      2.0,
+      -90
+     ],
+     "walk": [
+      [
+       0.0,
+       6.0,
+       2.0
+      ]
+     ],
+     "speed": 7.0
+    },
+    {
+     "id": "fp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -6.5,
+      1.0,
+      -90
+     ],
+     "walk": [
+      [
+       0.0,
+       7.5,
+       1.0
+      ]
+     ],
+     "speed": 7.0
+    },
+    {
+     "id": "fp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.0,
+      -0.5,
+      -90
+     ],
+     "walk": [
+      [
+       0.0,
+       9.0,
+       -0.5
+      ]
+     ],
+     "speed": 7.0
+    },
+    {
+     "id": "fp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -4.0,
+      2.2,
+      -90
+     ],
+     "walk": [
+      [
+       0.0,
+       10.0,
+       2.2
+      ]
+     ],
+     "speed": 7.0
+    },
+    {
+     "id": "fp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.5,
+      0.6,
+      -90
+     ],
+     "walk": [
+      [
+       0.0,
+       11.5,
+       0.6
+      ]
+     ],
+     "speed": 7.0
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "plug",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 50,
+     "follow": true
+    },
+    {
+     "at": "w5-0.05",
+     "on": "remy",
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "The mayor had a giant charger there.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     6.5,
+     -5.8,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "evil"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "plug",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "show": 0,
+     "color": "#22c55e",
+     "size": 1.6,
+     "pos": [
+      2.0,
+      -11.0,
+      13.2
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.53,
+      -3.96,
+      -15.60538001423049
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      4.89,
+      -3.43,
+      -52.13653689122243
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -8.7,
+      -2.06,
+      -28.877518280639084
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.61,
+      -1.03,
+      -3.5683790973062486
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      10.24,
+      -4.4,
+      16.68817686529944
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.54,
+      -3.37,
+      44.165436857195616
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.03,
+      -2.68,
+      20.569377044351114
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.21,
+      -2.86,
+      50.531840110064934
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.08,
+      -2.29,
+      -6.645473273908721
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12.52,
+      -1.79,
+      -48.305482832294736
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.87,
+      -6.09,
+      55.857616667784356
+     ]
+    },
+    {
+     "id": "cp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.03,
+      -3.43,
+      -23.876856188939357
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.67,
+      -4.99,
+      -17.89074134757839
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.79,
+      -3.14,
+      -40.428045363471625
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:charger",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": "w5-0.05",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -35
+    }
+   ]
+  },
+  {
+   "text": "Every phone in town was plugged into it.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     6.5,
+     -5.8,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "smug"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "cable end",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90
+    }
+   ],
+   "frames": [
+    {
+     "name": "rack",
+     "pos": [
+      8.625,
+      -10.5,
+      0
+     ],
+     "size": [
+      4.6,
+      3.0,
+      9.0
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.53,
+      -3.96,
+      -15.60538001423049
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      4.89,
+      -3.43,
+      -52.13653689122243
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -8.7,
+      -2.06,
+      -28.877518280639084
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.61,
+      -1.03,
+      -3.5683790973062486
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      10.24,
+      -4.4,
+      16.68817686529944
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.54,
+      -3.37,
+      44.165436857195616
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.03,
+      -2.68,
+      20.569377044351114
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.21,
+      -2.86,
+      50.531840110064934
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.08,
+      -2.29,
+      -6.645473273908721
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12.52,
+      -1.79,
+      -48.305482832294736
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.87,
+      -6.09,
+      55.857616667784356
+     ]
+    },
+    {
+     "id": "cp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.03,
+      -3.43,
+      -23.876856188939357
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.67,
+      -4.99,
+      -17.89074134757839
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.79,
+      -3.14,
+      -40.428045363471625
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:rack",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w5-0.05",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "A whole town of pigeons, playing his game.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     6.5,
+     -5.8,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "evil"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "plug",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      6.17,
+      1.39,
+      0
+     ],
+     "yaw": 35.4232278678836
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      8.12,
+      3.03,
+      0
+     ],
+     "yaw": -46.41528424162267
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      -4.1,
+      3.34,
+      0
+     ],
+     "yaw": 31.887054195497015
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      14.65,
+      -4.46,
+      0
+     ],
+     "yaw": -34.14225969303213
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      -6.21,
+      3.68,
+      0
+     ],
+     "yaw": 22.877032932828996
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      -10.24,
+      -3.31,
+      0
+     ],
+     "yaw": 12.373199688918518
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      -2.9,
+      -1.39,
+      0
+     ],
+     "yaw": 24.560296096909113
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      11.48,
+      -2.58,
+      0
+     ],
+     "yaw": 9.422259486824942
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      16.18,
+      3.71,
+      0
+     ],
+     "yaw": -18.674182433638563
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      13.07,
+      -6.56,
+      0
+     ],
+     "yaw": 53.49602220506205
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      4.69,
+      -3.23,
+      0
+     ],
+     "yaw": -21.984001720394737
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "screen",
+     "pos": [
+      -10.6,
+      4.25,
+      0
+     ],
+     "yaw": 4.023688963300117
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6.69,
+      0.66,
+      35.4232278678836
+     ],
+     "pecks": [
+      0.47,
+      1.15,
+      1.39,
+      2.17,
+      3.21
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.47,
+      2.41,
+      -46.41528424162267
+     ],
+     "pecks": [
+      0.23,
+      0.82,
+      1.42,
+      1.59,
+      2.25
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.62,
+      2.58,
+      31.887054195497015
+     ],
+     "pecks": [
+      0.08,
+      0.56,
+      1.29,
+      1.52,
+      1.88
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      14.14,
+      -5.2,
+      -34.14225969303213
+     ],
+     "pecks": [
+      0.49,
+      1.01,
+      1.87,
+      2.25,
+      2.97
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.86,
+      2.85,
+      22.877032932828996
+     ],
+     "pecks": [
+      0.48,
+      1.01,
+      1.56,
+      1.96,
+      2.43
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.05,
+      -4.19,
+      12.373199688918518
+     ],
+     "pecks": [
+      0.0,
+      0.54,
+      1.06,
+      1.97,
+      2.28
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.53,
+      -2.21,
+      24.560296096909113
+     ],
+     "pecks": [
+      0.03,
+      0.48,
+      1.3,
+      2.01,
+      1.85
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.63,
+      -3.47,
+      9.422259486824942
+     ],
+     "pecks": [
+      0.0,
+      0.5,
+      1.38,
+      1.5,
+      2.56
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.89,
+      2.86,
+      -18.674182433638563
+     ],
+     "pecks": [
+      0.18,
+      0.82,
+      1.13,
+      2.09,
+      2.77
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.79,
+      -7.1,
+      53.49602220506205
+     ],
+     "pecks": [
+      0.05,
+      0.65,
+      1.4,
+      1.65,
+      2.77
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      4.35,
+      -4.06,
+      -21.984001720394737
+     ],
+     "pecks": [
+      0.09,
+      0.58,
+      1.33,
+      2.19,
+      2.05
+     ]
+    },
+    {
+     "id": "cp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.54,
+      3.35,
+      4.023688963300117
+     ],
+     "pecks": [
+      0.2,
+      0.8,
+      1.52,
+      1.89,
+      2.42
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.02,
+      -2.07,
+      40.611513740175866
+     ],
+     "pecks": [
+      0.07,
+      0.75,
+      1.28,
+      2.01,
+      1.97
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.04,
+      -5.86,
+      41.36806764064356
+     ],
+     "pecks": [
+      0.15,
+      0.85,
+      1.47,
+      2.23,
+      2.4
+     ]
+    },
+    {
+     "id": "cp14",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.64,
+      0.52,
+      -2.5149059825818014
+     ],
+     "pecks": [
+      0.15,
+      0.63,
+      1.23,
+      2.24,
+      2.91
+     ]
+    },
+    {
+     "id": "cp15",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6.81,
+      -2.01,
+      -19.38254876722071
+     ],
+     "pecks": [
+      0.04,
+      0.69,
+      1.38,
+      1.67,
+      2.63
+     ]
+    },
+    {
+     "id": "cp16",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.25,
+      0.14,
+      19.6822133967148
+     ],
+     "pecks": [
+      0.38,
+      1.01,
+      1.42,
+      2.09,
+      2.95
+     ]
+    },
+    {
+     "id": "cp17",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      8.73,
+      -4.27,
+      53.465706414049905
+     ],
+     "pecks": [
+      0.32,
+      0.78,
+      1.5,
+      1.86,
+      2.8
+     ]
+    },
+    {
+     "id": "cp18",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.56,
+      -0.42,
+      28.53928232566878
+     ],
+     "pecks": [
+      0.41,
+      1.07,
+      1.75,
+      2.28,
+      3.19
+     ]
+    },
+    {
+     "id": "cp19",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      16.7,
+      -1.8,
+      3.520809692327518
+     ],
+     "pecks": [
+      0.08,
+      0.77,
+      1.22,
+      1.95,
+      2.6
+     ]
+    },
+    {
+     "id": "cp20",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      9.91,
+      -5.61,
+      33.64459538718296
+     ],
+     "pecks": [
+      0.29,
+      0.85,
+      1.5,
+      2.22,
+      2.73
+     ]
+    },
+    {
+     "id": "cp21",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      9.61,
+      -7.2,
+      -40.797231865124516
+     ],
+     "pecks": [
+      0.22,
+      0.73,
+      1.46,
+      2.04,
+      2.06
+     ]
+    },
+    {
+     "id": "cp22",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.15,
+      -5.01,
+      -53.50283870833231
+     ],
+     "pecks": [
+      0.07,
+      0.56,
+      1.06,
+      1.44,
+      2.33
+     ]
+    },
+    {
+     "id": "cp24",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      5.43,
+      3.04,
+      38.222639974200504
+     ],
+     "pecks": [
+      0.21,
+      0.82,
+      1.29,
+      1.67,
+      2.61
+     ]
+    },
+    {
+     "id": "cp25",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.47,
+      2.33,
+      -59.88630260659413
+     ],
+     "pecks": [
+      0.05,
+      0.66,
+      1.02,
+      1.88,
+      2.75
+     ]
+    },
+    {
+     "id": "cp26",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -0.72,
+      -2.75,
+      -32.839696264198246
+     ],
+     "pecks": [
+      0.15,
+      0.69,
+      1.53,
+      2.18,
+      2.54
+     ]
+    },
+    {
+     "id": "cp27",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.89,
+      -2.93,
+      -21.70169417991395
+     ],
+     "pecks": [
+      0.49,
+      1.01,
+      1.63,
+      1.93,
+      2.91
+     ]
+    },
+    {
+     "id": "cp28",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.45,
+      1.59,
+      -58.4156044003696
+     ],
+     "pecks": [
+      0.27,
+      0.95,
+      1.56,
+      1.8,
+      2.33
+     ]
+    },
+    {
+     "id": "cp29",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.36,
+      3.38,
+      -24.817409373285805
+     ],
+     "pecks": [
+      0.3,
+      0.92,
+      1.51,
+      2.21,
+      2.22
+     ]
+    },
+    {
+     "id": "cp30",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      10.35,
+      -1.0,
+      -55.62853038057434
+     ],
+     "pecks": [
+      0.13,
+      0.81,
+      1.47,
+      1.89,
+      1.94
+     ]
+    },
+    {
+     "id": "cp31",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      5.27,
+      0.29,
+      15.868241473017122
+     ],
+     "pecks": [
+      0.24,
+      0.79,
+      1.34,
+      2.23,
+      2.24
+     ]
+    },
+    {
+     "id": "cp32",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.02,
+      1.7,
+      23.35457841664349
+     ],
+     "pecks": [
+      0.22,
+      0.86,
+      1.57,
+      1.67,
+      2.49
+     ]
+    },
+    {
+     "id": "cp33",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      4.47,
+      -2.03,
+      -20.31155925576857
+     ],
+     "pecks": [
+      0.08,
+      0.73,
+      1.01,
+      1.6,
+      2.7
+     ]
+    },
+    {
+     "id": "cp34",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.23,
+      0.45,
+      57.442318858538215
+     ],
+     "pecks": [
+      0.5,
+      0.96,
+      1.82,
+      2.01,
+      2.94
+     ]
+    },
+    {
+     "id": "cp35",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      16.57,
+      0.34,
+      -43.8448932820084
+     ],
+     "pecks": [
+      0.15,
+      0.63,
+      1.35,
+      1.81,
+      2.11
+     ]
+    },
+    {
+     "id": "cp36",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -8.75,
+      -3.33,
+      -51.359527158853034
+     ],
+     "pecks": [
+      0.03,
+      0.66,
+      1.37,
+      1.48,
+      2.26
+     ]
+    },
+    {
+     "id": "cp37",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.69,
+      2.82,
+      -15.09621538389191
+     ],
+     "pecks": [
+      0.03,
+      0.52,
+      1.24,
+      1.76,
+      2.74
+     ]
+    },
+    {
+     "id": "cp38",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -4.1,
+      -1.43,
+      -29.49716910784728
+     ],
+     "pecks": [
+      0.38,
+      0.86,
+      1.39,
+      2.0,
+      2.91
+     ]
+    },
+    {
+     "id": "cp39",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -6.62,
+      0.35,
+      18.601649112943633
+     ],
+     "pecks": [
+      0.04,
+      0.52,
+      1.01,
+      1.84,
+      2.08
+     ]
+    },
+    {
+     "id": "cp40",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      14.31,
+      -2.21,
+      -21.205651663922815
+     ],
+     "pecks": [
+      0.4,
+      1.03,
+      1.33,
+      1.86,
+      3.15
+     ]
+    }
+   ],
+   "frames": [
+    {
+     "name": "flock",
+     "pos": [
+      3,
+      -2.5,
+      0
+     ],
+     "size": [
+      26,
+      10,
+      2
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:flock",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w5-0.05",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "park",
+   "place": {
+    "remy": [
+     -9,
+     2.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "think",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "plug",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6.69,
+      0.66,
+      35.4232278678836
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      16.27,
+      0.64,
+      50.678999599850044
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.13,
+      -2.38,
+      53.20280603979765
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.47,
+      2.41,
+      -46.41528424162267
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.07,
+      -4.79,
+      5.251303108311646
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.5,
+      -4.43,
+      49.96144461702623
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      10.97,
+      -5.74,
+      35.65763897174453
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.84,
+      -0.71,
+      -44.79609209396763
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.95,
+      2.09,
+      -34.86523410058585
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.54,
+      3.31,
+      44.68893185241623
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.32,
+      3.08,
+      4.706816264497277
+     ]
+    },
+    {
+     "id": "cp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      17.0,
+      2.33,
+      -24.14533225753587
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.16,
+      -5.67,
+      -42.5157708551181
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.05,
+      -4.19,
+      12.373199688918518
+     ]
+    },
+    {
+     "id": "cp14",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.9,
+      -0.04,
+      -19.45237660465618
+     ]
+    },
+    {
+     "id": "cp15",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.7,
+      1.5,
+      -2.310577604395327
+     ]
+    },
+    {
+     "id": "cp16",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.53,
+      -2.21,
+      24.560296096909113
+     ]
+    },
+    {
+     "id": "cp17",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.35,
+      -7.3,
+      34.5285964776521
+     ]
+    },
+    {
+     "id": "cp18",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.01,
+      -1.14,
+      -58.910593581656585
+     ]
+    },
+    {
+     "id": "cp19",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.6,
+      -5.51,
+      54.621587950939954
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "One plug kept every battery full.",
+   "set": "park",
+   "place": {
+    "remy": [
+     -9,
+     2.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "point",
+     "xy": [
+      15.525,
+      -8.0
+     ],
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "plug",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90
+    }
+   ],
+   "signs": [
+    {
+     "text": "100%",
+     "show": "w5",
+     "color": "#22c55e",
+     "size": 1.6,
+     "pos": [
+      2.0,
+      -11.0,
+      13.2
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6.69,
+      0.66,
+      35.4232278678836
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      16.27,
+      0.64,
+      50.678999599850044
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.13,
+      -2.38,
+      53.20280603979765
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.47,
+      2.41,
+      -46.41528424162267
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.07,
+      -4.79,
+      5.251303108311646
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.5,
+      -4.43,
+      49.96144461702623
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      10.97,
+      -5.74,
+      35.65763897174453
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.84,
+      -0.71,
+      -44.79609209396763
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.95,
+      2.09,
+      -34.86523410058585
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.54,
+      3.31,
+      44.68893185241623
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.32,
+      3.08,
+      4.706816264497277
+     ]
+    },
+    {
+     "id": "cp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      17.0,
+      2.33,
+      -24.14533225753587
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.16,
+      -5.67,
+      -42.5157708551181
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.05,
+      -4.19,
+      12.373199688918518
+     ]
+    },
+    {
+     "id": "cp14",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.9,
+      -0.04,
+      -19.45237660465618
+     ]
+    },
+    {
+     "id": "cp15",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.7,
+      1.5,
+      -2.310577604395327
+     ]
+    },
+    {
+     "id": "cp16",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.53,
+      -2.21,
+      24.560296096909113
+     ]
+    },
+    {
+     "id": "cp17",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.35,
+      -7.3,
+      34.5285964776521
+     ]
+    },
+    {
+     "id": "cp18",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.01,
+      -1.14,
+      -58.910593581656585
+     ]
+    },
+    {
+     "id": "cp19",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.6,
+      -5.51,
+      54.621587950939954
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:plug",
+     "size": "medium",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w4-0.10",
+     "on": "prop:charger",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I ran. Past the mayor. Through a thousand pigeons.",
+   "set": "park",
+   "place": {
+    "remy": [
+     -15,
+     1.0,
+     -90
+    ],
+    "mayor": [
+     2.5,
+     -2.8,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "run",
+     "to": [
+      26,
+      1.0
+     ],
+     "at": 0,
+     "stop": false
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "plug",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.84,
+      -2.91,
+      -59.2277935102652
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -9.58,
+      -4.56,
+      13.998005122034215
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.77,
+      -5.49,
+      24.417647075249647
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.29,
+      -6.24,
+      -46.68629664263824
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      5.71,
+      -3.4,
+      -13.960218617682216
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      10.38,
+      -6.96,
+      -25.058630521631144
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      8.23,
+      -3.65,
+      -9.389352599165399
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -9.37,
+      -6.09,
+      -34.81318438362219
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.56,
+      -3.21,
+      -36.06201346921857
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      14.59,
+      -2.84,
+      -53.42527726666984
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -0.64,
+      -4.89,
+      -57.18202092939618
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.48,
+      -7.05,
+      -0.39100211478385916
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.63,
+      -5.27,
+      -12.223821408601566
+     ]
+    },
+    {
+     "id": "cp16",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.58,
+      -2.92,
+      10.09677919647251
+     ]
+    },
+    {
+     "id": "cp17",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      17.58,
+      -4.46,
+      -57.796006161918434
+     ]
+    },
+    {
+     "id": "cp18",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.98,
+      -5.76,
+      -7.971300680898771
+     ]
+    },
+    {
+     "id": "cp19",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.6,
+      -5.15,
+      -21.034852431983722
+     ]
+    },
+    {
+     "id": "cp20",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.24,
+      -3.36,
+      36.905978705261546
+     ]
+    },
+    {
+     "id": "cp21",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.75,
+      -6.28,
+      55.68897285527514
+     ]
+    },
+    {
+     "id": "cp22",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.8,
+      -5.54,
+      20.100644490388717
+     ]
+    },
+    {
+     "id": "cp23",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -4.23,
+      -7.23,
+      57.031074294077925
+     ]
+    },
+    {
+     "id": "cp24",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.36,
+      -6.75,
+      7.431857834213986
+     ]
+    },
+    {
+     "id": "cp25",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.15,
+      -2.83,
+      -0.66770254176474
+     ]
+    },
+    {
+     "id": "cp26",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.87,
+      -6.58,
+      15.562047797781815
+     ]
+    },
+    {
+     "id": "cp27",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      17.79,
+      -2.79,
+      5.322446205104583
+     ]
+    },
+    {
+     "id": "cp28",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      8.99,
+      -5.1,
+      -1.1741147438616721
+     ]
+    },
+    {
+     "id": "rp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      4.0,
+      0.0,
+      61.99593327450867
+     ],
+     "z_keys": [
+      [
+       0.59,
+       0
+      ],
+      [
+       0.89,
+       8.0
+      ]
+     ]
+    },
+    {
+     "id": "rp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      5.5,
+      2.0,
+      -65.81443605976779
+     ],
+     "z_keys": [
+      [
+       0.66,
+       0
+      ],
+      [
+       0.96,
+       9.0
+      ]
+     ]
+    },
+    {
+     "id": "rp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6.5,
+      -0.6,
+      82.08616894006488
+     ],
+     "z_keys": [
+      [
+       0.71,
+       0
+      ],
+      [
+       1.01,
+       10.0
+      ]
+     ]
+    },
+    {
+     "id": "rp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      8.0,
+      1.3,
+      -47.16636712345955
+     ],
+     "z_keys": [
+      [
+       0.78,
+       0
+      ],
+      [
+       1.08,
+       8.0
+      ]
+     ]
+    },
+    {
+     "id": "rp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      9.2,
+      -0.4,
+      -47.511343847261784
+     ],
+     "z_keys": [
+      [
+       0.84,
+       0
+      ],
+      [
+       1.14,
+       9.0
+      ]
+     ]
+    },
+    {
+     "id": "rp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      10.5,
+      2.2,
+      22.122305080146347
+     ],
+     "z_keys": [
+      [
+       0.9,
+       0
+      ],
+      [
+       1.2,
+       10.0
+      ]
+     ]
+    },
+    {
+     "id": "rp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.5,
+      0.3,
+      52.80121507709933
+     ],
+     "z_keys": [
+      [
+       0.95,
+       0
+      ],
+      [
+       1.25,
+       8.0
+      ]
+     ]
+    },
+    {
+     "id": "rp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.0,
+      1.8,
+      -31.71010233003077
+     ],
+     "z_keys": [
+      [
+       1.02,
+       0
+      ],
+      [
+       1.32,
+       9.0
+      ]
+     ]
+    },
+    {
+     "id": "rp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.8,
+      -0.5,
+      -49.192945311411215
+     ],
+     "z_keys": [
+      [
+       1.06,
+       0
+      ],
+      [
+       1.36,
+       10.0
+      ]
+     ]
+    },
+    {
+     "id": "rp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.2,
+      3.0,
+      -6.658675593296138
+     ],
+     "z_keys": [
+      [
+       0.74,
+       0
+      ],
+      [
+       1.04,
+       8.0
+      ]
+     ]
+    },
+    {
+     "id": "rp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12.2,
+      3.2,
+      12.852467044184436
+     ],
+     "z_keys": [
+      [
+       0.98,
+       0
+      ],
+      [
+       1.28,
+       9.0
+      ]
+     ]
+    },
+    {
+     "id": "rp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.0,
+      0.8,
+      -8.571680368232649
+     ],
+     "z_keys": [
+      [
+       1.12,
+       0
+      ],
+      [
+       1.42,
+       10.0
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "remy",
+     "size": "medium",
+     "height": "chest",
+     "az": 55,
+     "follow": true
+    },
+    {
+     "at": "w3-0.05",
+     "on": [
+      "remy",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 50
+    },
+    {
+     "at": "w6-0.05",
+     "on": "remy",
+     "size": "wide",
+     "height": "ground",
+     "az": 60,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     "w6",
+     0.7
+    ],
+    [
+     "whoosh",
+     "w6",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "And I pulled the plug.",
+   "set": "park",
+   "place": {
+    "remy": [
+     16.12,
+     -5.9,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "torso.pitch": 25,
+      "head.nod": 10
+     },
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "hold",
+     "item": "pp_plug",
+     "at": "w2"
+    },
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 155,
+      "rarm.raise": -10,
+      "torso.pitch": -8
+     },
+     "face": "joy",
+     "at": "w2+0.05",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_plug",
+     "name": "plug",
+     "pos": [
+      15.525,
+      -8.0,
+      0
+     ],
+     "yaw": -90,
+     "hide": "w2"
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.05,
+      -1.34,
+      50.90527008284752
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.92,
+      -5.47,
+      1.429036685016662
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.86,
+      1.22,
+      -48.705185252493784
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.33,
+      -6.5,
+      37.15734412406131
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.26,
+      -7.04,
+      57.863210495853394
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      9.22,
+      -0.31,
+      13.867524549428495
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -8.54,
+      -7.33,
+      3.4057519404574492
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.69,
+      -5.41,
+      -30.96683836017423
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.34,
+      -2.4,
+      -7.136266001201186
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6.53,
+      -1.79,
+      16.835004950301254
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.0,
+      -0.21,
+      -5.120414208053077
+     ]
+    },
+    {
+     "id": "cp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -5.88,
+      3.47,
+      59.4829969987439
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      6.48,
+      0.29,
+      -22.16673395813401
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -6.95,
+      -4.32,
+      -51.573180052808894
+     ]
+    },
+    {
+     "id": "cp14",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      4.86,
+      -3.1,
+      41.59003462574144
+     ]
+    },
+    {
+     "id": "cp15",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.5,
+      3.04,
+      41.677172796336535
+     ]
+    },
+    {
+     "id": "cp16",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.99,
+      -5.19,
+      49.23263137250177
+     ]
+    },
+    {
+     "id": "cp17",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -1.66,
+      3.28,
+      -12.309073430486265
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "remy",
+      "prop:plug"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w2",
+     0.7
+    ],
+    [
+     "ui_glitch",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Zero percent.",
+   "set": "park",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "pp_charger_empty",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0%",
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.6,
+     "pos": [
+      2.0,
+      -11.0,
+      13.2
+     ]
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.57,
+      -1.34,
+      50.90527008284752
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.36,
+      -0.57,
+      35.157224702394316
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -9.18,
+      -4.16,
+      -49.11953550097927
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12.29,
+      0.13,
+      -54.97435963561848
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      17.47,
+      3.11,
+      18.47070402406085
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.55,
+      -1.69,
+      -52.8538673797374
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -6.29,
+      -4.84,
+      -56.39008929302537
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.92,
+      -2.65,
+      41.09125542222384
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.72,
+      -4.44,
+      59.71874405557013
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      17.87,
+      1.74,
+      24.937154579753937
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.54,
+      -4.97,
+      -25.315206322295744
+     ]
+    },
+    {
+     "id": "cp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -9.89,
+      0.93,
+      -11.952023409781077
+     ]
+    },
+    {
+     "id": "cp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.4,
+      -3.25,
+      54.96508599837762
+     ]
+    },
+    {
+     "id": "cp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      13.42,
+      -7.49,
+      -34.83391023244666
+     ]
+    },
+    {
+     "id": "cp14",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.31,
+      -2.33,
+      57.64307294091506
+     ]
+    },
+    {
+     "id": "cp15",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -0.08,
+      -6.7,
+      15.534589468082899
+     ]
+    },
+    {
+     "id": "cp16",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.36,
+      -4.53,
+      -49.54269619773959
+     ]
+    },
+    {
+     "id": "cp17",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.02,
+      3.1,
+      30.96486203925106
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:charger",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "kick": 0.1
+    }
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     0.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "park",
+   "place": {
+    "teacher": [
+     -6.0,
+     2.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "unturkey",
+     "id": "tp",
+     "at": 0.02
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.04
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "tp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      -6.0,
+      2.0,
+      20
+     ]
+    },
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.17,
+      0.05,
+      31.981110763517307
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.14,
+      -4.64,
+      16.2871043527187
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.15,
+      2.09,
+      8.752880309906615
+     ]
+    },
+    {
+     "id": "cp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -6.92,
+      -2.97,
+      59.26056153327956
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -8.9,
+      -3.99,
+      54.00469295442002
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.48,
+      -5.2,
+      -21.971522010528844
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.82,
+      -0.6,
+      36.670208431759775
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.76,
+      -6.6,
+      8.785193183400366
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.95,
+      -6.46,
+      -37.15949512712101
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      8.8,
+      -4.38,
+      22.82997720549959
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_charger_empty",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "punch": 0.04
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "park",
+   "place": {
+    "neighbor": [
+     6.0,
+     2.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "neighbor",
+     "do": "unturkey",
+     "id": "gp",
+     "at": 0.02
+    },
+    {
+     "who": "neighbor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": 0.04
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "gp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      6.0,
+      2.0,
+      -20
+     ]
+    },
+    {
+     "id": "cp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.05,
+      0.09,
+      16.19999284856648
+     ]
+    },
+    {
+     "id": "cp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.37,
+      -5.12,
+      35.11600298402956
+     ]
+    },
+    {
+     "id": "cp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12.24,
+      -1.86,
+      0.6100984164013994
+     ]
+    },
+    {
+     "id": "cp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.81,
+      -4.95,
+      -32.07660583205356
+     ]
+    },
+    {
+     "id": "cp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -10.73,
+      3.47,
+      28.642530236275306
+     ]
+    },
+    {
+     "id": "cp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      14.25,
+      -0.73,
+      -55.91159287980279
+     ]
+    },
+    {
+     "id": "cp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -2.13,
+      -2.03,
+      -46.10282273696406
+     ]
+    },
+    {
+     "id": "cp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      16.56,
+      -3.45,
+      -41.422433190624325
+     ]
+    },
+    {
+     "id": "cp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      12.53,
+      -6.13,
+      51.35326357443586
+     ]
+    },
+    {
+     "id": "cp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.59,
+      -1.43,
+      -18.849429129353247
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_charger_empty",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "neighbor",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "punch": 0.04
+    }
+   ]
+  },
+  {
+   "text": "Poof.",
+   "set": "park",
+   "place": {
+    "kai": [
+     1.0,
+     5.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "unturkey",
+     "id": "kp2",
+     "at": 0.02
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0.02
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "leader": "kai",
+     "n": 8,
+     "cols": 4,
+     "gap": 3.6,
+     "row": 2.6,
+     "back": 2.8,
+     "appear": 0.02,
+     "appear_step": 0.02
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "kp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      1.0,
+      5.0,
+      0
+     ]
+    },
+    {
+     "id": "kq0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      -4.4,
+      2.2,
+      0
+     ]
+    },
+    {
+     "id": "kq1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      -0.8,
+      2.2,
+      0
+     ]
+    },
+    {
+     "id": "kq2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      2.8,
+      2.2,
+      0
+     ]
+    },
+    {
+     "id": "kq3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      6.4,
+      2.2,
+      0
+     ]
+    },
+    {
+     "id": "kq4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      -4.4,
+      -0.4,
+      0
+     ]
+    },
+    {
+     "id": "kq5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      -0.8,
+      -0.4,
+      0
+     ]
+    },
+    {
+     "id": "kq6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      2.8,
+      -0.4,
+      0
+     ]
+    },
+    {
+     "id": "kq7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "hide": 0.02,
+     "at": [
+      6.4,
+      -0.4,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_charger_empty",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The whole park turned back into people.",
+   "set": "park",
+   "place": {
+    "remy": [
+     2.0,
+     8.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w6-0.20"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "leader": "remy",
+     "n": 32,
+     "cols": 8,
+     "gap": 3.9,
+     "row": 2.8,
+     "back": 3.0,
+     "appear": "w3",
+     "appear_step": 0.02
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "wp0",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.65,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "wp1",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.75,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.22
+     ]
+    },
+    {
+     "id": "wp2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.85,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.34
+     ]
+    },
+    {
+     "id": "wp3",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.05,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.46
+     ]
+    },
+    {
+     "id": "wp4",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.95,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.58
+     ]
+    },
+    {
+     "id": "wp5",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.85,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "wp6",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.75,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.22
+     ]
+    },
+    {
+     "id": "wp7",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.65,
+      5.0,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.34
+     ]
+    },
+    {
+     "id": "wp8",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.65,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.46
+     ]
+    },
+    {
+     "id": "wp9",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.75,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.58
+     ]
+    },
+    {
+     "id": "wp10",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.85,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "wp11",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.05,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.22
+     ]
+    },
+    {
+     "id": "wp12",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.95,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.34
+     ]
+    },
+    {
+     "id": "wp13",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.85,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.46
+     ]
+    },
+    {
+     "id": "wp14",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.75,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.58
+     ]
+    },
+    {
+     "id": "wp15",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.65,
+      2.2,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "wp16",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.65,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.22
+     ]
+    },
+    {
+     "id": "wp17",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.75,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.34
+     ]
+    },
+    {
+     "id": "wp18",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.85,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.46
+     ]
+    },
+    {
+     "id": "wp19",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.05,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.58
+     ]
+    },
+    {
+     "id": "wp20",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.95,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "wp21",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.85,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.22
+     ]
+    },
+    {
+     "id": "wp22",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.75,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.34
+     ]
+    },
+    {
+     "id": "wp23",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.65,
+      -0.6,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.46
+     ]
+    },
+    {
+     "id": "wp24",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -11.65,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.58
+     ]
+    },
+    {
+     "id": "wp25",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -7.75,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "wp26",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      -3.85,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.22
+     ]
+    },
+    {
+     "id": "wp27",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      0.05,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.34
+     ]
+    },
+    {
+     "id": "wp28",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      3.95,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.46
+     ]
+    },
+    {
+     "id": "wp29",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      7.85,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.58
+     ]
+    },
+    {
+     "id": "wp30",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      11.75,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.1
+     ]
+    },
+    {
+     "id": "wp31",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      15.65,
+      -3.4,
+      0
+     ],
+     "hide": "w3",
+     "pecks": [
+      0.22
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_charger_empty",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:flock2",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w3-0.05",
+     "on": "remy",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.7
+    ]
+   ],
+   "frames": [
+    {
+     "name": "flock2",
+     "pos": [
+      2,
+      2.5,
+      0
+     ],
+     "size": [
+      10,
+      4,
+      1.5
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mom flew down, popped back, and hugged me so hard.",
+   "set": "park",
+   "place": {
+    "mom": [
+     -1.6,
+     2.0,
+     -35
+    ],
+    "remy": [
+     1.6,
+     2.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "land",
+     "at": "w1",
+     "dur": 0.5
+    },
+    {
+     "who": "mom",
+     "do": "unturkey",
+     "id": "mp",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "pop",
+     "at": "w3"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "hug",
+     "to": "mom",
+     "at": "w6",
+     "face": "joy",
+     "until": "w9+0.30"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "flying": {
+    "mom": 8
+   },
+   "turkeys": [
+    {
+     "id": "mp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "trail": "mom",
+     "z_keys": [
+      [
+       0.0,
+       8
+      ],
+      [
+       "w2+0.20",
+       0
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_charger_empty",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "frames": [
+    {
+     "name": "momsky",
+     "pos": [
+      -1.6,
+      2.0,
+      0
+     ],
+     "size": [
+      3,
+      3,
+      9
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:momsky",
+     "size": "wide",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w3-0.05",
+     "on": [
+      "remy",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "punch": "w3"
+    },
+    {
+     "at": "w6-0.05",
+     "on": [
+      "remy",
+      "mom"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then she put her phone in a drawer.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -0.6,
+     1.6,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hold",
+     "item": "phone",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 55,
+      "rarm.raise": -20,
+      "torso.pitch": 18,
+      "head.nod": 12
+     },
+     "face": "happy",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "neutral",
+     "face": "joy",
+     "at": "w7+0.10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "pp_drawer",
+     "name": "drawer",
+     "pos": [
+      2.6,
+      0.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "pp_phone_flat",
+     "name": "phone",
+     "pos": [
+      2.6,
+      1.5,
+      2.06
+     ],
+     "yaw": 10,
+     "show": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "prop:drawer"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "And the mayor? He checked his screen time. Ten hours. Poof.",
+   "set": "park",
+   "place": {
+    "mayor": [
+     6.5,
+     -3.8,
+     -10
+    ],
+    "remy": [
+     -2.0,
+     2.0,
+     -30
+    ],
+    "mom": [
+     -6.0,
+     2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": {
+      "rarm.swing": 70,
+      "rarm.raise": -6,
+      "head.nod": 12
+     },
+     "at": 0,
+     "keep": true,
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "mayor",
+     "do": "turkey",
+     "id": "yp",
+     "at": "w10"
+    },
+    {
+     "who": "remy",
+     "do": "face",
+     "face": "joy",
+     "at": "w10+0.10"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "joy",
+     "at": "w10+0.10"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "turkeys": [
+    {
+     "id": "yp",
+     "style": "pigeon",
+     "scale": 0.5,
+     "pecks": [
+      "w10+0.20"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_charger_empty",
+     "name": "charger",
+     "pos": [
+      2.0,
+      -11.0,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.25
+    },
+    {
+     "prop": "pp_outlet",
+     "name": "outlet",
+     "pos": [
+      16.825,
+      -8.0,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9:59:59",
+     "show": "w4",
+     "color": "#facc15",
+     "size": 0.8,
+     "hide": "w8",
+     "over": "mayor"
+    },
+    {
+     "text": "10:00:00",
+     "show": "w8",
+     "color": "#ef4444",
+     "size": 0.8,
+     "over": "mayor"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4-0.05",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8-0.05",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "punch": "w8"
+    },
+    {
+     "at": "w10-0.05",
+     "on": "mayor",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "kick": "w10"
+    }
+   ]
+  },
+  {
+   "text": "Now he eats bread in the park.",
+   "set": "park",
+   "place": {
+    "remy": [
+     -4.2,
+     1.6,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "remy",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "remy",
+     "do": "show",
+     "at": "w4-0.05"
+    },
+    {
+     "who": "remy",
+     "do": "point",
+     "xy": [
+      0,
+      0.4
+     ],
+     "at": "w4",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "ym",
+     "style": "pigeon",
+     "scale": 0.5,
+     "at": [
+      0,
+      0.4,
+      -15
+     ],
+     "pecks": [
+      "w2",
+      "w4",
+      "w6"
+     ]
+    },
+    {
+     "id": "g2",
+     "style": "pigeon",
+     "scale": 0.35,
+     "at": [
+      2.6,
+      1.4,
+      -60
+     ],
+     "pecks": [
+      "w1",
+      "w5"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "pp_bread",
+     "name": "bread",
+     "pos": [
+      0.2,
+      2.4,
+      0.0
+     ],
+     "yaw": 10
+    }
+   ],
+   "signs": [
+    {
+     "text": "MAYOR",
+     "pos": [
+      0,
+      0.4,
+      2.9
+     ],
+     "show": 0,
+     "color": "#facc15",
+     "size": 0.7,
+     "sfx": "boing"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 0.8,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4-0.05",
+     "on": [
+      "remy",
+      "prop:bread"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "sfx": [
+    [
+     "bird",
+     "w2",
+     0.5
+    ]
+   ]
+  }
+ ]
+}
