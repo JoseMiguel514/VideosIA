@@ -129,3 +129,22 @@ def place_on(set_name, on, x=None, y=None):
     x = (x0 + x1) / 2 if x is None else min(max(x, x0 + 0.5), x1 - 0.5)
     y = (y0 + y1) / 2 if y is None else min(max(y, y0 + 0.5), y1 - 0.5)
     return x, y, z
+
+
+# naughty_float (2026-12-12): Jax's Christmas card (render/proplib.py nf_card)
+PROPS["nf_card"] = dict(size=(1.7, 0.4, 1.25), hand=True)
+HAND.add("nf_card")
+
+
+# pigeon_phone (2026-12-12): the mayor's giant charger etc. (render/proplib.py pp_*)
+PROPS.update({
+    "pp_charger":       dict(size=(14.0, 4.4, 9.5)),
+    "pp_charger_empty": dict(size=(14.0, 4.4, 9.5)),
+    "pp_plug":          dict(size=(1.0, 2.2, 0.9), hand=True, grip=(0.0, -0.2, -1.9)),
+    "pp_outlet":        dict(size=(1.4, 1.4, 3.0)),
+    "pp_fridge":        dict(size=(3.2, 2.8, 7.0)),
+    "pp_drawer":        dict(size=(3.4, 2.4, 2.9)),
+    "pp_phone_flat":    dict(size=(0.6, 1.0, 0.15)),
+    "pp_bread":         dict(size=(3.0, 2.6, 0.4)),
+})
+HAND.add("pp_plug")

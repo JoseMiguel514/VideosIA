@@ -1,0 +1,43 @@
+{
+  "use": "school classroom: tests, exams, lessons, teacher at the chalkboard, desks, a ticking wall clock, grades",
+  "look": "hall",
+  "surface": "tile",
+  "ambience": null,
+  "stage": [
+    -6,
+    -2,
+    6,
+    4
+  ],
+  "regions": [],
+  "lanes": [
+    [
+      -16,
+      4.8,
+      16,
+      4.8
+    ]
+  ],
+  "spots": [
+    [
+      -10.5,
+      1.5,
+      160
+    ],
+    [
+      10.5,
+      1.5,
+      200
+    ],
+    [
+      -15.5,
+      2.5,
+      120
+    ],
+    [
+      15.5,
+      2.5,
+      240
+    ]
+  ]
+}

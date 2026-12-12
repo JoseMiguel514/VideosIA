@@ -620,3 +620,125 @@ def build(name, parent=None):
     if parent is not None:
         k.root.parent = parent
     return k.root
+
+
+# naughty_float (2026-12-12): Jax's Christmas card from the North Pole (held upright, front toward +y)
+def nf_card(k):
+    k.box((1.7, 0.05, 1.25), (0, 0, 0.63), "#f8fafc", rough=0.7, bevel=0.01)                 # white border
+    k.box((1.5, 0.06, 1.05), (0, 0.01, 0.63), "#dc2626", rough=0.6, bevel=0.0)                # red front
+    k.box((0.7, 0.07, 0.16), (0, 0.02, 0.38), "#166534", rough=0.6, bevel=0.0)                # tree tiers
+    k.box((0.5, 0.07, 0.16), (0, 0.02, 0.54), "#16a34a", rough=0.6, bevel=0.0)
+    k.box((0.3, 0.07, 0.16), (0, 0.02, 0.70), "#22c55e", rough=0.6, bevel=0.0)
+    k.box((0.14, 0.07, 0.14), (0, 0.02, 0.86), "#facc15", rough=0.4, emit=0.6, bevel=0.0)     # star
+    k.box((0.12, 0.07, 0.12), (0, 0.02, 0.24), "#78350f", rough=0.7, bevel=0.0)               # trunk
+    k.box((1.6, 0.04, 1.15), (0.06, -0.12, 0.6), "#fef2f2", rough=0.8, bevel=0.0, rot=(0, 0, 18))  # back panel
+
+
+BUILDERS["nf_card"] = nf_card
+
+
+# pigeon_phone (2026-12-12): the mayor's giant phone charger, its plug + outlet, a fridge, a drawer, bread
+def _pp_charger(k, full=True):
+    """Giant battery charger: a chunky power bank with a level display, phone racks on both sides (every phone
+    plugged in by a cable), and a thick power cable running along the ground to local x = +10 (the plug goes there)."""
+    import sets_school
+    k.box((10.0, 4.4, 0.6), (0, 0, 0.3), "#374151", rough=0.6, bevel=0.15)                 # plinth
+    k.box((7.0, 3.4, 8.0), (0, 0, 4.6), "#1e3a8a", rough=0.45, bevel=0.35)                  # body
+    k.box((2.6, 1.8, 0.9), (0, 0, 9.0), "#9ca3af", rough=0.35, bevel=0.15)                  # terminal nub
+    k.box((5.4, 0.2, 5.4), (0, 1.72, 4.5), "#0b0f17", rough=0.3, bevel=0.1)                 # display frame
+    for i in range(5):                                                                        # level bars
+        on = full or i == 0
+        col = ("#22c55e" if full else "#ef4444") if on else "#1f2937"
+        k.box((4.4, 0.1, 0.78), (0, 1.84, 2.4 + i * 1.02), col, emit=2.2 if on else 0.0, bevel=0.03)
+    k.box((0.7, 0.14, 2.0), (0.25, 1.95, 7.9), "#facc15", rot=(0, -25, 0), emit=1.0, bevel=0.04)   # lightning bolt
+    k.box((0.7, 0.14, 1.6), (-0.25, 1.95, 7.3), "#facc15", rot=(0, -25, 0), emit=1.0, bevel=0.04)
+    t = sets_school.text("CHARGE", (0, 1.95, 8.7), 0.7, "#ffffff", emit=1.5)
+    t.parent = k.root
+    for sx in (-1, 1):                                                                        # phone racks
+        x0 = sx * 5.3
+        for zz in (0.6, 2.6, 4.6, 6.6):
+            k.box((3.4, 2.6, 0.25), (x0, 0, zz), "#9ca3af", rough=0.5, bevel=0.06)
+        for (px, py) in ((-1.55, -1.15), (1.55, -1.15), (-1.55, 1.15), (1.55, 1.15)):
+            k.box((0.22, 0.22, 6.4), (x0 + px, py, 3.4), "#6b7280", bevel=0.05)
+        for zz in (0.73, 2.73, 4.73):
+            for j, px in enumerate((-1.0, 0.0, 1.0)):
+                case = ("#f472b6", "#60a5fa", "#facc15", "#a78bfa", "#34d399", "#fb923c")[(j + int(zz) + (sx > 0) * 3) % 6]
+                k.box((0.6, 0.14, 1.0), (x0 + px, 0.6, zz + 0.5), case, bevel=0.04)
+                k.box((0.48, 0.05, 0.82), (x0 + px, 0.69, zz + 0.52), "#7dd3fc", emit=1.4, bevel=0.0)
+                ln = abs(x0 + px) - 3.5                                                       # cable into the body
+                k.box((ln, 0.1, 0.1), (sx * (3.5 + ln / 2), 0.2, zz + 0.2), "#111827", bevel=0.0)
+    k.box((10.0, 0.55, 0.5), (5.0, 2.4, 0.25), "#111827", rough=0.6, bevel=0.15)            # main power cable
+
+
+def pp_charger(k):
+    _pp_charger(k, True)
+
+
+def pp_charger_empty(k):
+    _pp_charger(k, False)
+
+
+def pp_plug(k):
+    """A giant wall plug, prongs toward +y, a cable stub out the back (-y). Hand-holdable."""
+    k.box((0.9, 1.0, 0.8), (0, 0, 0.4), "#111827", rough=0.4, bevel=0.15)
+    k.box((1.0, 0.2, 0.9), (0, 0.45, 0.4), "#374151", rough=0.4, bevel=0.06)
+    for sx in (-0.2, 0.2):
+        k.box((0.1, 0.55, 0.28), (sx, 0.8, 0.4), "#d1d5db", rough=0.2, bevel=0.02)
+    k.box((0.42, 0.9, 0.42), (0, -0.85, 0.4), "#111827", rough=0.6, bevel=0.1)
+
+
+def pp_outlet(k):
+    """A chunky power post with a wall socket on its -x face (the plug goes in at local (-0.75, 0, 0.4))."""
+    k.box((1.3, 1.3, 3.0), (0, 0, 1.5), "#e5e7eb", rough=0.5, bevel=0.12)
+    k.box((1.36, 1.36, 0.35), (0, 0, 2.5), "#f97316", rough=0.5, bevel=0.06)
+    k.box((0.08, 0.9, 0.9), (-0.68, 0, 0.6), "#f8fafc", rough=0.4, bevel=0.03)
+    for sy in (-0.2, 0.2):
+        k.box((0.06, 0.1, 0.3), (-0.72, sy, 0.6), "#111827", bevel=0.0)
+    k.box((0.5, 0.08, 0.9), (0, 0.67, 1.7), "#facc15", rot=(0, -25, 0), emit=0.8, bevel=0.02)
+
+
+def pp_fridge(k):
+    """A tall white fridge, doors toward +y, with handles and magnets."""
+    k.box((3.2, 2.6, 7.0), (0, 0, 3.5), "#f1f5f9", rough=0.35, bevel=0.2)
+    k.box((3.1, 0.06, 0.08), (0, 1.31, 4.9), "#cbd5e1", bevel=0.0)                        # freezer seam
+    k.box((0.2, 0.3, 1.2), (1.2, 1.45, 5.8), "#94a3b8", rough=0.3, bevel=0.06)             # handles
+    k.box((0.2, 0.3, 2.2), (1.2, 1.45, 3.4), "#94a3b8", rough=0.3, bevel=0.06)
+    for (x, z, c) in ((-0.8, 3.8, "#ef4444"), (-0.2, 3.2, "#3b82f6"), (-0.9, 2.6, "#facc15"), (0.1, 6.0, "#22c55e")):
+        k.box((0.35, 0.08, 0.35), (x, 1.33, z), c, bevel=0.03)
+    k.box((1.1, 0.04, 1.4), (-0.4, 1.32, 2.0), "#fef3c7", rough=0.8, bevel=0.0)            # a drawing
+
+
+def pp_drawer(k):
+    """A wooden chest of drawers, waist high, top drawer pulled open toward +y (inside top at z ~2.05)."""
+    k.box((3.4, 1.8, 2.9), (0, 0, 1.45), "#8b5a2b", rough=0.6, bevel=0.1)
+    for z in (0.55, 1.35):
+        k.box((3.0, 0.08, 0.65), (0, 0.92, z), "#a0522d", rough=0.6, bevel=0.04)
+        k.box((0.5, 0.15, 0.14), (0, 1.0, z), "#facc15", rough=0.3, bevel=0.03)
+    k.box((3.0, 1.6, 0.16), (0, 1.1, 1.97), "#a0522d", rough=0.6, bevel=0.02)             # open drawer: floor
+    for sx in (-1.45, 1.45):
+        k.box((0.1, 1.6, 0.6), (sx, 1.1, 2.2), "#a0522d", rough=0.6, bevel=0.02)
+    k.box((3.0, 0.12, 0.7), (0, 1.9, 2.2), "#a0522d", rough=0.6, bevel=0.03)
+    k.box((0.5, 0.15, 0.14), (0, 2.0, 2.2), "#facc15", rough=0.3, bevel=0.03)
+
+
+def pp_phone_flat(k):
+    """A phone lying face up (pink case, glowing screen)."""
+    k.box((0.6, 1.0, 0.12), (0, 0, 0.06), "#f472b6", bevel=0.03)
+    k.box((0.48, 0.84, 0.03), (0, 0, 0.13), "#7dd3fc", emit=1.2, bevel=0.0)
+
+
+def pp_bread(k):
+    """Bread on the ground: a slice, a crust and crumbs (pigeon food)."""
+    k.box((1.3, 1.3, 0.3), (0, 0, 0.15), "#b45309", rough=0.8, bevel=0.12)
+    k.box((1.1, 1.1, 0.06), (0, 0, 0.3), "#fde68a", rough=0.9, bevel=0.0)
+    k.box((1.4, 0.4, 0.35), (1.2, -0.6, 0.18), "#b45309", rot=(0, 0, 30), rough=0.8, bevel=0.12)
+    import random as _r
+    r = _r.Random(5)
+    for i in range(9):
+        s = r.uniform(0.15, 0.3)
+        k.box((s, s, s * 0.7), (r.uniform(-1.6, 1.6), r.uniform(-1.3, 1.3), s * 0.35), "#fcd34d", rough=0.9, bevel=0.0)
+
+
+for _n in ("pp_charger", "pp_charger_empty", "pp_plug", "pp_outlet", "pp_fridge", "pp_drawer", "pp_phone_flat",
+           "pp_bread"):
+    BUILDERS[_n] = globals()[_n]
