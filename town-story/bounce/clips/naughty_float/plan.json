@@ -1,0 +1,3493 @@
+{
+ "cast": {
+  "leo": "red",
+  "nora": "nora",
+  "mom": "mom",
+  "jax": "jax",
+  "santa": "santa",
+  "fogg": "fogg",
+  "mayor": "mayor",
+  "lunchlady": "lunchlady",
+  "principal": "principal",
+  "grandma": "grandma",
+  "theo": "theo",
+  "mia": "mia",
+  "kai": "kai",
+  "ben": "ben",
+  "lily": "lily",
+  "dex": "dex",
+  "zoe": "zoe",
+  "pip": "pip",
+  "holly": "holly"
+ },
+ "beats": [
+  {
+   "text": "In this town, every naughty thing you do makes you float higher.",
+   "set": "dining_room",
+   "place": {
+    "theo": [
+     -1.2,
+     0.5,
+     -10
+    ],
+    "mia": [
+     3.4,
+     1.0,
+     25
+    ],
+    "mom": [
+     -6.5,
+     2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie",
+     "arm": "down"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "at": 0,
+     "h": 3.2,
+     "dur": 0.45
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "sus"
+    },
+    {
+     "who": "theo",
+     "do": "fly",
+     "at": "w9",
+     "h": 5.4,
+     "dur": 0.4
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w10",
+     "face": "pain"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    }
+   ],
+   "flying": {
+    "mia": 2.0
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": -1.5
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ],
+    [
+     "thud",
+     "w10",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "pose_at": 0.45,
+     "move": "push",
+     "amount": 0.45
+    },
+    {
+     "at": "w3",
+     "on": [
+      "theo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "theo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "world_az": true,
+     "pose_at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "Steal a cookie, and your feet leave the ground.",
+   "set": "dining_room",
+   "place": {
+    "kai": [
+     -1.4,
+     -1.6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "kai",
+     "do": "hold",
+     "at": "w1",
+     "item": "cookie"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w6",
+     "h": 2.4,
+     "dur": 0.8
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": -1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": -25,
+     "pose_at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Lie to your mom, and you bump the ceiling.",
+   "set": "bedroom",
+   "place": {
+    "ben": [
+     -1.6,
+     -0.5,
+     -35
+    ],
+    "mom": [
+     2.6,
+     0.5,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "angry",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w5",
+     "h": 4.5,
+     "dur": 0.35
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w6",
+     "face": "pain"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "pose_at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "And on Christmas Eve, Santa takes the highest kid to the North Pole.",
+   "set": "north_pole",
+   "place": {
+    "santa": [
+     2.8,
+     0.0,
+     30
+    ],
+    "dex": [
+     -2.4,
+     0.5,
+     -25
+    ],
+    "pip": [
+     -8.5,
+     -2.0,
+     -30
+    ],
+    "holly": [
+     8.5,
+     -2.0,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "santa",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "santa",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -2.4,
+      0.5
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "dex",
+     "do": "land",
+     "at": "w7",
+     "dur": 0.9
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w8",
+     "face": "cry"
+    }
+   ],
+   "flying": {
+    "dex": 4.5
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "santa",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "dex",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "pose_at": "w5"
+    },
+    {
+     "at": "w9",
+     "on": [
+      "santa",
+      "dex"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Forever.",
+   "set": "north_pole",
+   "place": {
+    "dex": [
+     -1.6,
+     0.5,
+     -15
+    ],
+    "santa": [
+     1.8,
+     0.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "santa",
+     "do": "nod",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I'm the highest kid in town.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0.0,
+     4.0,
+     0
+    ],
+    "kai": [
+     -4.6,
+     5.5,
+     -20
+    ],
+    "lily": [
+     4.6,
+     5.5,
+     20
+    ],
+    "nora": [
+     2.4,
+     9.0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "wave",
+     "at": 0,
+     "face": "blushing"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w5",
+     "h": 7.0,
+     "dur": 0.6
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "flying": {
+    "leo": 5.5,
+    "kai": 1.0,
+    "lily": 2.2
+   },
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "kai",
+      "lily",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Not because I'm bad.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0.0,
+     4.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": 0,
+     "turn": -22
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w1",
+     "turn": 22
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w3",
+     "turn": 0
+    }
+   ],
+   "flying": {
+    "leo": 7.0
+   },
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Because Jax keeps framing me.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.5,
+     3.0,
+     0
+    ],
+    "jax": [
+     7.0,
+     7.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3.0,
+      5.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -1.5,
+      3.0
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w3",
+     "face": "angry"
+    }
+   ],
+   "flying": {
+    "leo": 7.0
+   },
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 55,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "He broke the lamp.",
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     2.2,
+     1.0,
+     30
+    ],
+    "leo": [
+     -3.4,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      0.4,
+      -0.6,
+      0
+     ],
+     "hide": "w2"
+    },
+    {
+     "prop": "lamp_broken",
+     "name": "broken lamp",
+     "pos": [
+      0.4,
+      -0.6,
+      0
+     ],
+     "yaw": 25,
+     "show": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w2",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "prop:broken lamp"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I floated up.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -3.4,
+     1.5,
+     -25
+    ],
+    "jax": [
+     2.2,
+     1.0,
+     30
+    ],
+    "mom": [
+     6.5,
+     2.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w1",
+     "h": 2.6,
+     "dur": 0.7
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -3.4,
+      1.5
+     ],
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "broken lamp",
+     "pos": [
+      0.4,
+      -0.6,
+      0
+     ],
+     "yaw": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "pose_at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "He ate the cookies.",
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     -1.0,
+     -1.4,
+     -10
+    ],
+    "leo": [
+     4.0,
+     1.5,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "eat",
+     "at": 0,
+     "item": "cookie",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "angry"
+    }
+   ],
+   "flying": {
+    "leo": 2.6
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": -2.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "prop:cookie jar"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "jax",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I floated up again.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     2.5,
+     1.5,
+     15
+    ],
+    "mom": [
+     -4.0,
+     2.0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie",
+     "arm": "down"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w2",
+     "h": 4.6,
+     "dur": 0.6
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "flying": {
+    "leo": 2.6
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "cookie jar",
+     "on": "dining_table",
+     "x": -1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": -15,
+     "pose_at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "He lied to Mom.",
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     -1.2,
+     2.0,
+     -35
+    ],
+    "mom": [
+     3.0,
+     1.5,
+     45
+    ],
+    "leo": [
+     -5.5,
+     -0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -5.5,
+      -0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "at": "w2",
+     "turn": -30
+    }
+   ],
+   "flying": {
+    "leo": 4.6
+   },
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Up again.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -5.5,
+     -0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": 0,
+     "h": 5.6,
+     "dur": 0.3
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "pain"
+    }
+   ],
+   "flying": {
+    "leo": 4.6
+   },
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "pose_at": "w1"
+    }
+   ]
+  },
+  {
+   "text": "My best friend Nora had to pull me back down.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.0,
+     4.0,
+     -15
+    ],
+    "nora": [
+     1.6,
+     4.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "jump",
+     "at": "w4",
+     "height": 2.0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w6",
+     "h": 0.8,
+     "dur": 1.1
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w9",
+     "face": "happy"
+    }
+   ],
+   "flying": {
+    "leo": 4.0
+   },
+   "contacts": [
+    [
+     "nora",
+     "leo",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "leo",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "world_az": true,
+     "pose_at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "But there's one rule nobody remembers.",
+   "set": "baseplate",
+   "place": {
+    "kai": [
+     -4.8,
+     0.5,
+     -20
+    ],
+    "lily": [
+     0.0,
+     1.5,
+     0
+    ],
+    "ben": [
+     4.8,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "sus"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w4",
+     "pose": "think",
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "RULE #2",
+     "pos": [
+      0,
+      0.5,
+      7.6
+     ],
+     "show": "w2",
+     "color": "#facc15",
+     "size": 1.2
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "lily",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "A hug pulls you down one foot.",
+   "set": "baseplate",
+   "place": {
+    "kai": [
+     -1.0,
+     1.0,
+     -40
+    ],
+    "mia": [
+     1.0,
+     1.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w1",
+     "to": "kai",
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w4",
+     "h": 1.8,
+     "dur": 0.5
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    }
+   ],
+   "flying": {
+    "kai": 3.0
+   },
+   "contacts": [
+    [
+     "kai",
+     "mia",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "-1 FOOT",
+     "pos": [
+      0,
+      1.0,
+      8.2
+     ],
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 1.1
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 25,
+     "world_az": true,
+     "pose_at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "And nobody hugs in this town.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     -2.0,
+     1.0,
+     -50
+    ],
+    "ben": [
+     2.0,
+     1.0,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "backwards",
+     "at": "w2",
+     "dist": 3.0,
+     "dur": 1.0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Way too embarrassing.",
+   "set": "school_front",
+   "place": {
+    "ben": [
+     3.0,
+     1.0,
+     20
+    ],
+    "lily": [
+     -2.0,
+     1.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "blushing",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then came Christmas Eve.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2.0,
+     4.0,
+     -10
+    ],
+    "nora": [
+     -6.0,
+     5.5,
+     -25
+    ],
+    "mom": [
+     3.2,
+     4.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w1",
+     "nod": -25
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "flying": {
+    "leo": 0.8
+   },
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "DEC 24",
+     "pos": [
+      0,
+      2.0,
+      11.0
+     ],
+     "show": "w2",
+     "color": "#f87171",
+     "size": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "nora",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Santa dropped out of the sky, right onto our street.",
+   "set": "driveway",
+   "place": {
+    "santa": [
+     1.0,
+     9.0,
+     0
+    ],
+    "leo": [
+     -4.0,
+     3.0,
+     -25
+    ],
+    "nora": [
+     -8.8,
+     4.0,
+     -30
+    ],
+    "mom": [
+     5.0,
+     2.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "drop",
+     "at": "w6",
+     "height": 24.0,
+     "time": 1.6,
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "santa",
+     "do": "get_up",
+     "at": "w9"
+    }
+   ],
+   "flying": {
+    "leo": 0.8
+   },
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "nora",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6-0.3",
+     "on": "santa",
+     "size": "wide",
+     "height": "ground",
+     "az": 25,
+     "pose_at": "w7",
+     "kick": "w6"
+    }
+   ]
+  },
+  {
+   "text": "And I started to rise.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.0,
+     4.0,
+     -10
+    ],
+    "mom": [
+     3.4,
+     4.6,
+     30
+    ],
+    "santa": [
+     6.0,
+     10.0,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w3",
+     "h": 3.4,
+     "dur": 1.2
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "flying": {
+    "leo": 0.8
+   },
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "world_az": true,
+     "pose_at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Mom grabbed my leg.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.0,
+     4.0,
+     -10
+    ],
+    "mom": [
+     1.0,
+     4.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "flying": {
+    "leo": 3.4
+   },
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Her feet left the ground too.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.0,
+     4.0,
+     -10
+    ],
+    "mom": [
+     1.0,
+     4.6,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w1",
+     "h": 6.6,
+     "dur": 1.0
+    },
+    {
+     "who": "mom",
+     "do": "fly",
+     "at": "w1",
+     "h": 3.2,
+     "dur": 1.0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "flying": {
+    "leo": 3.4
+   },
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": -15,
+     "world_az": true,
+     "pose_at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Nora jumped and grabbed Mom.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.6,
+     4.0,
+     -10
+    ],
+    "mom": [
+     0.6,
+     4.4,
+     10
+    ],
+    "nora": [
+     2.8,
+     4.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "jump",
+     "at": "w0",
+     "height": 2.5
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "angry"
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": "w3",
+     "h": 1.0,
+     "dur": 0.5
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "flying": {
+    "leo": 6.6,
+    "mom": 3.2
+   },
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w0-1",
+     "end"
+    ],
+    [
+     "nora",
+     "mom",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "pose_at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "Now all three of us were floating.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.6,
+     4.0,
+     -10
+    ],
+    "mom": [
+     0.6,
+     4.4,
+     10
+    ],
+    "nora": [
+     2.8,
+     4.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w2",
+     "h": 9.0,
+     "dur": 1.4
+    },
+    {
+     "who": "mom",
+     "do": "fly",
+     "at": "w2",
+     "h": 5.6,
+     "dur": 1.4
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": "w2",
+     "h": 3.4000000000000004,
+     "dur": 1.4
+    }
+   ],
+   "flying": {
+    "leo": 6.6,
+    "mom": 3.1999999999999997,
+    "nora": 1.0
+   },
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w0-1",
+     "end"
+    ],
+    [
+     "nora",
+     "mom",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Higher than the houses.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.6,
+     4.0,
+     -10
+    ],
+    "mom": [
+     0.6,
+     4.4,
+     10
+    ],
+    "nora": [
+     2.8,
+     4.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": 0,
+     "h": 19.0,
+     "dur": 1.4
+    },
+    {
+     "who": "mom",
+     "do": "fly",
+     "at": 0,
+     "h": 15.6,
+     "dur": 1.4
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": 0,
+     "h": 13.4,
+     "dur": 1.4
+    }
+   ],
+   "flying": {
+    "leo": 9.0,
+    "mom": 5.6,
+    "nora": 3.4000000000000004
+   },
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w0-1",
+     "end"
+    ],
+    [
+     "nora",
+     "mom",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Higher than the trees.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.6,
+     4.0,
+     -10
+    ],
+    "mom": [
+     0.6,
+     4.4,
+     10
+    ],
+    "nora": [
+     2.8,
+     4.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": 0,
+     "h": 27.0,
+     "dur": 1.3
+    },
+    {
+     "who": "mom",
+     "do": "fly",
+     "at": 0,
+     "h": 23.6,
+     "dur": 1.3
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": 0,
+     "h": 21.4,
+     "dur": 1.3
+    }
+   ],
+   "flying": {
+    "leo": 19.0,
+    "mom": 15.6,
+    "nora": 13.4
+   },
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w0-1",
+     "end"
+    ],
+    [
+     "nora",
+     "mom",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": -25,
+     "world_az": true,
+     "follow": true
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Santa pointed right at me.",
+   "set": "driveway",
+   "place": {
+    "santa": [
+     2.0,
+     6.0,
+     10
+    ],
+    "jax": [
+     -6.0,
+     8.0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -1.0,
+      4.0
+     ],
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.0,
+     4.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think",
+     "face": "shock"
+    }
+   ],
+   "flying": {
+    "leo": 12.0
+   },
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "If one hug pulls you down a foot,",
+   "set": "baseplate_night",
+   "place": {
+    "kai": [
+     -1.0,
+     1.0,
+     -40
+    ],
+    "mia": [
+     1.0,
+     1.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w1",
+     "to": "kai",
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w4",
+     "h": 1.8,
+     "dur": 0.5
+    }
+   ],
+   "flying": {
+    "kai": 3.0
+   },
+   "contacts": [
+    [
+     "kai",
+     "mia",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "-1 FOOT",
+     "pos": [
+      0,
+      1.0,
+      8.2
+     ],
+     "show": "w5",
+     "color": "#4ade80",
+     "size": 1.1
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true,
+     "pose_at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "the whole town could pull me home.",
+   "set": "driveway",
+   "place": {
+    "mayor": [
+     0.0,
+     10.0,
+     0
+    ],
+    "leo": [
+     -1.0,
+     4.0,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w4",
+     "face": "grin"
+    }
+   ],
+   "flying": {
+    "leo": 12.0
+   },
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "followers": [
+    {
+     "leader": "mayor",
+     "n": 18,
+     "cols": 6,
+     "gap": 3.6,
+     "row": 3.6,
+     "back": 3.0,
+     "appear": "w1",
+     "appear_step": 0.02
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "So I yelled, everybody, hug!",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.0,
+     4.0,
+     -10
+    ],
+    "kai": [
+     -2.6,
+     10.0,
+     -40
+    ],
+    "lily": [
+     0.2,
+     10.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "scream"
+    },
+    {
+     "who": "lily",
+     "do": "hug",
+     "at": "w4",
+     "to": "kai",
+     "face": "happy"
+    }
+   ],
+   "flying": {
+    "leo": 12.0
+   },
+   "contacts": [
+    [
+     "kai",
+     "lily",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4-0.2",
+     "on": [
+      "kai",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The mailman hugged the mayor.",
+   "set": "driveway",
+   "place": {
+    "fogg": [
+     -1.0,
+     6.0,
+     -40
+    ],
+    "mayor": [
+     1.0,
+     6.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag",
+     "arm": "down"
+    },
+    {
+     "who": "fogg",
+     "do": "hug",
+     "at": "w2",
+     "to": "mayor",
+     "face": "happy"
+    }
+   ],
+   "contacts": [
+    [
+     "fogg",
+     "mayor",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "fogg",
+      "mayor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady hugged the principal.",
+   "set": "driveway",
+   "place": {
+    "lunchlady": [
+     -1.0,
+     6.0,
+     -40
+    ],
+    "principal": [
+     1.0,
+     6.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "lunchlady",
+     "do": "hold",
+     "at": 0,
+     "item": "tray",
+     "until": "w3"
+    },
+    {
+     "who": "lunchlady",
+     "do": "hug",
+     "at": "w3",
+     "to": "principal",
+     "face": "joy"
+    }
+   ],
+   "contacts": [
+    [
+     "lunchlady",
+     "principal",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lunchlady",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Grandma hugged everyone.",
+   "set": "driveway",
+   "place": {
+    "grandma": [
+     -1.0,
+     7.5,
+     0
+    ],
+    "kai": [
+     1.0,
+     7.5,
+     40
+    ],
+    "fogg": [
+     -5.6,
+     2.5,
+     -40
+    ],
+    "mayor": [
+     -3.6,
+     2.5,
+     40
+    ],
+    "lunchlady": [
+     3.6,
+     2.5,
+     -40
+    ],
+    "principal": [
+     5.6,
+     2.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "fogg",
+     "do": "hug",
+     "at": 0,
+     "to": "mayor",
+     "until": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "lunchlady",
+     "do": "hug",
+     "at": 0,
+     "to": "principal",
+     "face": "joy"
+    },
+    {
+     "who": "grandma",
+     "do": "hug",
+     "at": "w1",
+     "to": "kai",
+     "face": "joy"
+    }
+   ],
+   "contacts": [
+    [
+     "grandma",
+     "kai",
+     "w0-1",
+     "end"
+    ],
+    [
+     "fogg",
+     "mayor",
+     "w0-1",
+     "end"
+    ],
+    [
+     "lunchlady",
+     "principal",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "grandma",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "fogg",
+      "mayor",
+      "grandma",
+      "kai",
+      "lunchlady",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "One by one, we floated back down.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -1.6,
+     4.0,
+     -10
+    ],
+    "mom": [
+     0.6,
+     4.4,
+     10
+    ],
+    "nora": [
+     2.8,
+     4.8,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "land",
+     "at": "w1",
+     "dur": 0.6
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "fly",
+     "at": "w0",
+     "h": 3.0,
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "do": "land",
+     "at": "w3",
+     "dur": 0.6
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w0",
+     "h": 6.0,
+     "dur": 0.6
+    },
+    {
+     "who": "leo",
+     "do": "fly",
+     "at": "w3",
+     "h": 3.0,
+     "dur": 0.6
+    },
+    {
+     "who": "leo",
+     "do": "land",
+     "at": "w5",
+     "dur": 0.7
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "flying": {
+    "leo": 9.0,
+    "mom": 5.6,
+    "nora": 3.4
+   },
+   "contacts": [
+    [
+     "mom",
+     "leo",
+     "w0-1",
+     "end"
+    ],
+    [
+     "nora",
+     "mom",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mom",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w3"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "mom",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "world_az": true,
+     "pose_at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "But Jax didn't hug anybody.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0.0,
+     7.0,
+     0
+    ],
+    "kai": [
+     -6.2,
+     4.0,
+     -40
+    ],
+    "lily": [
+     -3.6,
+     4.0,
+     40
+    ],
+    "ben": [
+     3.6,
+     4.0,
+     -40
+    ],
+    "zoe": [
+     6.2,
+     4.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "hug",
+     "at": 0,
+     "to": "lily",
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "hug",
+     "at": "w1",
+     "to": "zoe",
+     "face": "joy"
+    }
+   ],
+   "contacts": [
+    [
+     "kai",
+     "lily",
+     "w0-1",
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     "w0-1",
+     "end"
+    ]
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "kai",
+      "lily",
+      "ben",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Way too embarrassing.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0.0,
+     7.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "at": "w1",
+     "turn": -25,
+     "nod": -10
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "His feet left the ground.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     0.0,
+     7.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "sus",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "fly",
+     "at": "w2",
+     "h": 3.0,
+     "dur": 0.8
+    },
+    {
+     "who": "jax",
+     "do": "shock",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "pose_at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "And Santa took him instead.",
+   "set": "driveway",
+   "place": {
+    "jax": [
+     -1.4,
+     7.0,
+     -30
+    ],
+    "santa": [
+     2.0,
+     6.0,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "land",
+     "at": 0,
+     "dur": 0.4
+    },
+    {
+     "who": "santa",
+     "do": "scoop",
+     "at": "w2",
+     "target": "jax",
+     "face": "happy"
+    },
+    {
+     "who": "santa",
+     "do": "vanish",
+     "at": "w4+0.25"
+    },
+    {
+     "who": "jax",
+     "do": "vanish",
+     "at": "w4+0.25"
+    }
+   ],
+   "flying": {
+    "jax": 1.6
+   },
+   "look": "night",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4+0.25",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "santa"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Now every Christmas, Jax sends me a card from the North Pole.",
+   "set": "north_pole",
+   "place": {
+    "jax": [
+     -1.4,
+     0.5,
+     -15
+    ],
+    "santa": [
+     3.0,
+     -1.0,
+     20
+    ],
+    "pip": [
+     -7.5,
+     -2.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "santa",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "at": "w4",
+     "item": "nf_card"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "santa"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "It says sorry.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0.0,
+     5.0,
+     0
+    ],
+    "nora": [
+     3.4,
+     5.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "nf_card",
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "SORRY",
+     "pos": [
+      -1.2,
+      8.0,
+      7.2
+     ],
+     "show": "w2",
+     "color": "#f87171",
+     "size": 1.1
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "And it floats.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0.0,
+     5.0,
+     0
+    ],
+    "nora": [
+     3.4,
+     5.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "hold",
+     "at": 0,
+     "item": "nf_card",
+     "until": "w2"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "nf_card",
+     "name": "card",
+     "pos": [
+      -1.4,
+      7.0,
+      3.0
+     ],
+     "show": "w2",
+     "path": [
+      [
+       "w2",
+       -1.4,
+       7.0,
+       0,
+       3.0
+      ],
+      [
+       "w2+1.6",
+       -1.0,
+       7.4,
+       20,
+       8.5
+      ]
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "prop:card"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "pose_at": "w2+1.0"
+    }
+   ]
+  }
+ ]
+}
